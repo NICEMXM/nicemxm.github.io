@@ -1,6 +1,6 @@
 ---
 title: Altas：从重建到生成的自回归视图生成
-date: 2024-08-07
+date: 2026-12-07
 author: mxm
 categories:
   - 世界模型
